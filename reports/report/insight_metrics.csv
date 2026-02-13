@@ -1,0 +1,7 @@
+seg_size,Fear,Greed,pnl_median_delta_fear_minus_greed,axis,seg_freq,seg_consistency
+HighSize,8869.954118,22.593608,8847.36051,Size,,
+LowSize,3749.6080295,69.517562,3680.0904675,Size,,
+,8154.333837,22.593608,8131.740229,Frequency,Frequent,
+,3749.6080295,69.517562,3680.0904675,Frequency,Infrequent,
+,2732.447817,270.234905,2462.212912,Consistency,,ConsistentWinner
+,6065.712029,11.296804,6054.415225000001,Consistency,,Other
